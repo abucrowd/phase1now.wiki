@@ -45,7 +45,7 @@ Ejemplos que visualizo como podría ir:
 
 ### Enlaces a Proyectos: Especificaciones, UX, UI, Diseños Frontend, Diseños Backend, Modelos de Datos
 
-## Nutro - nivel proveedores a distrito
+## Nutria - nivel proveedores a distrito
 
 ### Enlaces a Proyectos: Especificaciones, UX, UI, Diseños Frontend, Diseños Backend, Modelos de Datos
 
