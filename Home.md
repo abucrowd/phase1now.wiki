@@ -27,6 +27,11 @@ s1: especificos para humano1.
 
 ### Enlaces a Proyectos: Especificaciones, UX, UI, Diseños Frontend, Diseños Backend, Modelos de Datos
 
+Ejemplos que visualizo como podría ir:
+Proyecto Eris01 - https://github.com/xxxxxxxx/eris01[https://github.com/xxxxxxxx/eris01](https://github.com/xxxxxxxx/eris01)https://github.com/xxxxxxxx/eris01 : Angular + Firebase
+Proyecto Eris01 - [https://github.com/yyyyyyyy/eris02](https://github.com/yyyyyyyy/eris02) : React + Python
+...
+
 ## Hebe - nivel camion a trozoDeCalle
 
 ### Enlaces a Proyectos: Especificaciones, UX, UI, Diseños Frontend, Diseños Backend, Modelos de Datos
